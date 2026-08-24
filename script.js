@@ -24,6 +24,29 @@ document.getElementById("hero-title").innerHTML = variant.html;
 document.getElementById("hero-lede").textContent = variant.lede;
 document.getElementById("year").textContent = new Date().getFullYear();
 
+const COUNT_KEY = "alpha-men-offer-end";
+function offerEnd() {
+  const stored = Number(localStorage.getItem(COUNT_KEY));
+  if (stored && stored > Date.now()) return stored;
+  const end = Date.now() + (3 * 60 + 11) * 60 * 1000 + 42 * 1000;
+  localStorage.setItem(COUNT_KEY, String(end));
+  return end;
+}
+const endAt = offerEnd();
+function pad(n) { return String(n).padStart(2, "0"); }
+function tickCount() {
+  let left = Math.max(0, endAt - Date.now());
+  const h = Math.floor(left / 3600000);
+  const m = Math.floor((left % 3600000) / 60000);
+  const s = Math.floor((left % 60000) / 1000);
+  const label = `${pad(h)}:${pad(m)}:${pad(s)}`;
+  document.querySelectorAll(".js-count").forEach((el) => {
+    el.textContent = label;
+  });
+}
+tickCount();
+window.setInterval(tickCount, 1000);
+
 if (CONFIG.paymentUrl) {
   document.querySelectorAll(".js-pay").forEach((link) => {
     link.setAttribute("href", CONFIG.paymentUrl);

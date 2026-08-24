@@ -237,6 +237,33 @@ h3 { font-size: 1.2rem; margin: 6px 0 8px; line-height: 1.2; }
   font-size: 1rem;
   text-decoration-thickness: 1.5px;
 }
+
+.urgency {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 14px;
+  margin: 0 0 18px;
+  padding: 10px 12px;
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 14px;
+  background: rgba(80, 16, 12, 0.55);
+  border: 1px solid rgba(224, 90, 70, 0.45);
+  box-shadow: 0 8px 24px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,180,160,.12);
+}
+.urgency p { margin: 0; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.01em; }
+.urgency-stock strong {
+  color: #ffb4a4;
+  font-size: 1.15rem;
+  font-weight: 800;
+  padding: 0 2px;
+}
+.urgency-clock {
+  color: #f0dfb0;
+  font-variant-numeric: tabular-nums;
+}
+.urgency-offer { margin: 0 0 18px; }
 .hero-copy .btn {
   width: 100%;
   max-width: 280px;
@@ -590,6 +617,14 @@ details p { margin-top: 10px; color: var(--muted); }
   display: flex;
   align-items: baseline;
   gap: 6px;
+  flex-wrap: wrap;
+}
+.sticky-left {
+  color: #ffb4a4;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 .sticky-bar strong {
   font-size: 1.85rem;
