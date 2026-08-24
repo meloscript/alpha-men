@@ -83,9 +83,8 @@ function showBuyPop() {
 
 function loopBuyPop() {
   showBuyPop();
-  const wait = 25000 + Math.floor(Math.random() * 15000);
-  window.setTimeout(loopBuyPop, wait);
+  window.setTimeout(loopBuyPop, 10000);
 }
 
-window.setTimeout(loopBuyPop, 8000);
+window.setTimeout(loopBuyPop, 4000);
 
