@@ -30,3 +30,61 @@ if (CONFIG.paymentUrl) {
     link.setAttribute("rel", "noopener noreferrer");
   });
 }
+
+const names = [
+  "Kouadio", "Koffi", "Yao", "Kouamé", "Konan", "Amani", "Bakary", "Seydou",
+  "Ibrahim", "Adama", "Moussa", "Franck", "Serge", "Wilfried", "Didier",
+  "Landry", "Yannick", "Junior", "Stéphane", "Armand", "Brice", "Hervé",
+  "Cheick", "Mamadou", "Issa", "Karim", "Ousmane", "Souleymane", "Cédric",
+  "Jean-Marc", "Patrick", "Alain", "Désiré", "Honoré", "Ange", "Abou",
+  "Christian", "Éric", "Gilles", "Marcel"
+];
+const places = [
+  "Yopougon", "Cocody", "Abobo", "Adjamé", "Treichville", "Marcory",
+  "Koumassi", "Port-Bouët", "Riviera", "Angré", "Deux Plateaux", "Biétry",
+  "Vridi", "Gonzagueville", "Niangon", "Williamsville", "Bassam",
+  "Bingerville", "Anyama", "Plateau", "Attécoubé", "Palmeraie", "Zone 4",
+  "Siporex", "Toit Rouge", "Angré 8e", "Riviera 2", "Abobo Gare"
+];
+const lines = [
+  (n, p) => `<strong>${n}</strong> · ${p} vient d'acheter le guide`,
+  (n, p) => `<strong>${n}</strong> à ${p} a commandé à l'instant`,
+  (n, p) => `<strong>${n}</strong> · ${p} vient de payer 600 FCFA`
+];
+
+const pop = document.getElementById("buy-pop");
+const popText = pop.querySelector("p");
+let lastKey = "";
+
+function pick(list, avoid) {
+  let item;
+  do {
+    item = list[Math.floor(Math.random() * list.length)];
+  } while (list.length > 1 && item === avoid);
+  return item;
+}
+
+function showBuyPop() {
+  if (document.hidden) return;
+  const name = pick(names, lastKey.split("|")[0]);
+  const place = pick(places, lastKey.split("|")[1]);
+  lastKey = `${name}|${place}`;
+  const line = lines[Math.floor(Math.random() * lines.length)];
+  popText.innerHTML = line(name, place);
+  pop.hidden = false;
+  requestAnimationFrame(() => pop.classList.add("is-on"));
+  window.setTimeout(() => {
+    pop.classList.remove("is-on");
+    window.setTimeout(() => {
+      if (!pop.classList.contains("is-on")) pop.hidden = true;
+    }, 400);
+  }, 4200);
+}
+
+function loopBuyPop() {
+  showBuyPop();
+  window.setTimeout(loopBuyPop, 6000);
+}
+
+window.setTimeout(loopBuyPop, 2500);
+
