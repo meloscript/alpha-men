@@ -239,29 +239,44 @@ h3 { font-size: 1.2rem; margin: 6px 0 8px; line-height: 1.2; }
 }
 
 .urgency {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 8px 14px;
+  display: grid;
+  gap: 4px;
   margin: 0 0 18px;
-  padding: 10px 12px;
+  padding: 12px 14px;
   width: fit-content;
-  max-width: 100%;
+  min-width: min(100%, 228px);
   border-radius: 14px;
   background: rgba(80, 16, 12, 0.55);
   border: 1px solid rgba(224, 90, 70, 0.45);
   box-shadow: 0 8px 24px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,180,160,.12);
 }
-.urgency p { margin: 0; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.01em; }
-.urgency-stock strong {
-  color: #ffb4a4;
-  font-size: 1.15rem;
-  font-weight: 800;
-  padding: 0 2px;
+.urgency p {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: baseline;
 }
+.urgency p span { color: rgba(247,241,228,.78); font-weight: 500; }
+.urgency p strong { font-size: 1.2rem; font-weight: 800; color: #fff8ee; }
+.urgency-left strong { color: #ffb4a4; font-size: 1.35rem; }
 .urgency-clock {
+  margin-top: 6px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255,180,160,.18);
   color: #f0dfb0;
+  font-size: 0.78rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.02em;
+  display: block !important;
+}
+.js-count {
   font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #fff4d4;
 }
 .urgency-offer { margin: 0 0 18px; }
 .hero-copy .btn {
