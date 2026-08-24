@@ -6,15 +6,15 @@ const CONFIG = {
 const variants = {
   a: {
     html: "Deviens l'homme <em>qu'aucune femme</em> ne peut oublier",
-    lede: "65 pages. 100% naturel. Reçu en quelques minutes."
+    lede: "65 pages. 100% naturel. Reçu instantanément par WhatsApp ou email."
   },
   b: {
     html: "Tu finis trop vite ? <em>Voici comment changer ça</em>",
-    lede: "Un protocole simple, 100% naturel. 65 pages, reçu en quelques minutes."
+    lede: "Un protocole simple, 100% naturel. PDF reçu instantanément."
   },
   c: {
     html: "La méthode que <em>peu d'hommes connaissent</em>",
-    lede: "Techniques naturelles, claires, applicables dès ce soir."
+    lede: "Techniques naturelles, claires. Tu reçois le guide tout de suite."
   }
 };
 
@@ -47,9 +47,9 @@ const places = [
   "Siporex", "Toit Rouge", "Angré 8e", "Riviera 2", "Abobo Gare"
 ];
 const lines = [
-  (n, p) => `<strong>${n}</strong> · ${p} vient d'acheter le guide`,
-  (n, p) => `<strong>${n}</strong> à ${p} a commandé à l'instant`,
-  (n, p) => `<strong>${n}</strong> · ${p} vient de payer 600 FCFA`
+  (n, p) => `<strong>${n}</strong> · ${p} vient d'acheter — reçu instantanément`,
+  (n, p) => `<strong>${n}</strong> à ${p} a le PDF maintenant`,
+  (n, p) => `<strong>${n}</strong> · ${p} vient de payer. Déjà reçu.`
 ];
 
 const pop = document.getElementById("buy-pop");
@@ -78,13 +78,14 @@ function showBuyPop() {
     window.setTimeout(() => {
       if (!pop.classList.contains("is-on")) pop.hidden = true;
     }, 400);
-  }, 4200);
+  }, 3500);
 }
 
 function loopBuyPop() {
   showBuyPop();
-  window.setTimeout(loopBuyPop, 6000);
+  const wait = 25000 + Math.floor(Math.random() * 15000);
+  window.setTimeout(loopBuyPop, wait);
 }
 
-window.setTimeout(loopBuyPop, 2500);
+window.setTimeout(loopBuyPop, 8000);
 

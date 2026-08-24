@@ -108,6 +108,14 @@ h3 { font-size: 1.2rem; margin: 6px 0 8px; line-height: 1.2; }
   background: var(--gold);
 }
 .lede { color: rgba(247,241,228,.82); font-size: 1.05rem; max-width: 28ch; margin: 12px 0 20px; font-weight: 500; line-height: 1.35; }
+.instant-note {
+  margin-top: 12px;
+  color: var(--gold-2);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-shadow: 0 2px 12px rgba(0,0,0,.55);
+}
 .muted { color: var(--muted); }
 
 .hero {
@@ -394,6 +402,11 @@ h3 { font-size: 1.2rem; margin: 6px 0 8px; line-height: 1.2; }
   line-height: 1;
 }
 .stat span { color: var(--muted); font-size: 0.88rem; letter-spacing: 0.06em; }
+.stat-word {
+  font-size: clamp(1.7rem, 6vw, 2.5rem) !important;
+  letter-spacing: -0.03em;
+  margin-top: 6px;
+}
 
 .deliver-grid { display: grid; gap: 22px; margin: 28px 0 36px; }
 .mockup {
@@ -464,6 +477,10 @@ h3 { font-size: 1.2rem; margin: 6px 0 8px; line-height: 1.2; }
 }
 .steps-grid strong { display: block; margin-bottom: 8px; font-family: var(--serif); font-size: 1.45rem; }
 .steps-grid p { color: var(--muted); }
+.steps-grid li:nth-child(2) {
+  border-color: var(--gold);
+  background: linear-gradient(180deg, rgba(212,176,86,.16), var(--card));
+}
 
 .compare { display: grid; gap: 14px; }
 .col { border-radius: var(--radius); padding: 28px; border: 1px solid var(--line); }
@@ -571,15 +588,17 @@ details p { margin-top: 10px; color: var(--muted); }
 
 .buy-pop {
   position: fixed;
+  top: 58px;
   left: 12px;
-  right: 12px;
-  bottom: calc(78px + env(safe-area-inset-bottom));
+  right: auto;
+  bottom: auto;
   z-index: 45;
   display: flex;
   align-items: center;
   gap: 10px;
+  width: min(340px, calc(100% - 24px));
   max-width: 340px;
-  padding: 12px 14px;
+  padding: 11px 13px;
   border-radius: 16px;
   background: rgba(14, 12, 10, 0.92);
   border: 1px solid rgba(212, 176, 86, 0.28);
@@ -587,7 +606,7 @@ details p { margin-top: 10px; color: var(--muted); }
   backdrop-filter: blur(16px);
   color: var(--text);
   pointer-events: none;
-  transform: translateY(10px);
+  transform: translateY(-8px);
   opacity: 0;
   transition: opacity .35s ease, transform .35s ease;
 }
@@ -696,9 +715,8 @@ details p { margin-top: 10px; color: var(--muted); }
   .moment-copy { padding: 48px 24px 64px; }
   .finale { padding: 90px 0 120px; }
   .buy-pop {
+    top: 76px;
     left: 24px;
-    right: auto;
-    bottom: 24px;
     width: min(360px, calc(100% - 48px));
   }
 }

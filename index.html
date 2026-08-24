@@ -4,17 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>ALPHA MEN™ — Guide pour durer plus longtemps | 600 FCFA</title>
-  <meta name="description" content="Guide numérique de 65 pages, 100% naturel, pour durer plus longtemps et reprendre confiance. Reçu en quelques minutes par email ou WhatsApp. 600 FCFA." />
+  <meta name="description" content="Guide numérique de 65 pages, 100% naturel. Tu reçois le PDF instantanément par WhatsApp ou email. 600 FCFA." />
   <meta name="theme-color" content="#050505" />
   <meta property="og:title" content="ALPHA MEN™ — Deviens l'homme qu'aucune femme ne peut oublier" />
-  <meta property="og:description" content="Guide simple et 100% naturel, 65 pages. Reçu en quelques minutes. 600 FCFA au lieu de 10 000 FCFA." />
+  <meta property="og:description" content="65 pages, 100% naturel. Reçu instantanément par WhatsApp ou email. 600 FCFA." />
   <meta property="og:type" content="product" />
-  <meta property="og:image" content="assets/cover-livre.png" />
+  <meta property="og:url" content="https://alpha-men.vercel.app/" />
+  <meta property="og:image" content="https://alpha-men.vercel.app/assets/cover-livre.png" />
+  <meta property="og:image:width" content="856" />
+  <meta property="og:image:height" content="1024" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" as="image" href="assets/moment.jpg" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20" />
+  <link rel="stylesheet" href="styles.css?v=21" />
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
@@ -28,16 +33,17 @@
   <main id="top">
     <section class="hero">
       <div class="hero-scene" aria-hidden="true">
-        <img src="assets/moment.jpg" alt="" />
+        <img src="assets/moment.jpg" alt="" fetchpriority="high" decoding="async" />
         <div class="hero-scene-shade"></div>
       </div>
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="label">Guide numérique</p>
+          <p class="label">Accès immédiat</p>
           <h1 id="hero-title">Deviens l'homme <em>qu'aucune femme</em> ne peut oublier</h1>
-          <p class="lede" id="hero-lede">65 pages. 100% naturel. Reçu en quelques minutes.</p>
+          <p class="lede" id="hero-lede">65 pages. 100% naturel. Reçu instantanément par WhatsApp ou email.</p>
           <p class="hero-price"><strong>600</strong><span>FCFA</span> <s>10 000 FCFA</s></p>
           <a class="btn btn-gold js-pay" href="https://ipclibuy.mychariow.shop/prd_a0lbiy/checkout" rel="noopener noreferrer" id="hero-cta">Acheter</a>
+          <p class="instant-note">Tu paies. Tu reçois le PDF tout de suite.</p>
         </div>
 
         <div class="hero-visual">
@@ -48,8 +54,8 @@
 
     <section class="product-shot" aria-label="Le guide">
       <div class="wrap">
-        <img class="cover-lg" src="assets/cover-livre.png" alt="Guide Virilité Naturelle, 65 pages" width="856" height="1024" />
-        <p class="product-caption">Virilité Naturelle · 65 pages</p>
+        <img class="cover-lg" src="assets/cover-livre.png" alt="Guide Virilité Naturelle, 65 pages" width="856" height="1024" loading="lazy" />
+        <p class="product-caption">Virilité Naturelle · 65 pages · reçu instantanément</p>
       </div>
     </section>
 
@@ -78,7 +84,7 @@
     </section>
 
     <section class="moment" aria-label="Le moment">
-      <img src="assets/moment.jpg" alt="Une femme dans un moment d'intensité" />
+      <img src="assets/moment.jpg" alt="Une femme dans un moment d'intensité" loading="lazy" />
       <div class="moment-shade"></div>
       <div class="moment-copy">
         <p class="kicker">Le moment</p>
@@ -96,11 +102,11 @@
             <li>Un guide de 65 pages, clair et direct</li>
             <li>Des techniques comportementales, respiratoires et musculaires reconnues</li>
             <li>Un accès à vie, à ton rythme</li>
-            <li>Livraison immédiate par email ou WhatsApp</li>
+            <li>Livraison instantanée par WhatsApp ou email</li>
           </ul>
         </div>
         <div class="cover-frame">
-          <img class="cover-lg" src="assets/cover-livre.png" alt="Guide Virilité Naturelle en grand format" width="856" height="1024" />
+          <img class="cover-lg" src="assets/cover-livre.png" alt="Guide Virilité Naturelle en grand format" width="856" height="1024" loading="lazy" />
         </div>
       </div>
     </section>
@@ -109,7 +115,7 @@
       <div class="wrap stats-grid">
         <div class="stat"><b>65</b><span>pages, un protocole clair</span></div>
         <div class="stat"><b>7</b><span>jours de programme bonus</span></div>
-        <div class="stat"><b>5 min</b><span>pour le recevoir</span></div>
+        <div class="stat"><b class="stat-word">Instantané</b><span>PDF dès le paiement, WhatsApp ou email</span></div>
       </div>
     </section>
 
@@ -120,7 +126,7 @@
 
         <div class="deliver-grid">
           <figure class="mockup">
-            <img src="assets/mockup-phone-sommaire.png" alt="Le guide ouvert sur téléphone, 65 pages" width="1080" height="1080" />
+            <img src="assets/mockup-phone-sommaire.png" alt="Le guide ouvert sur téléphone, 65 pages" width="1080" height="1080" loading="lazy" />
             <figcaption>65 pages · Table des matières</figcaption>
           </figure>
 
@@ -150,93 +156,70 @@
       </div>
     </section>
 
-    <section class="section proof">
-      <div class="wrap narrow center">
-        <p class="kicker">Preuve sociale</p>
-        <p class="stars" aria-label="5 étoiles">★★★★★</p>
-        <h2>100% de satisfaction</h2>
-        <p class="muted">1 avis à ce jour — on n'invente pas les témoignages. Les prochains avis iront ici, un par un.</p>
-      </div>
-    </section>
-
     <section class="section steps">
       <div class="wrap">
         <p class="kicker">Simple</p>
-        <h2>Comment ça marche</h2>
+        <h2>Tu reçois le guide tout de suite.</h2>
         <ol class="steps-grid">
           <li>
-            <strong>01 · Commande</strong>
-            <p>Tu cliques. Tu es envoyé vers le paiement.</p>
-          </li>
-          <li>
-            <strong>02 · Paiement</strong>
+            <strong>01 · Tu paies</strong>
             <p>600 FCFA — Mobile Money ou carte, en quelques secondes.</p>
           </li>
           <li>
-            <strong>03 · Réception</strong>
-            <p>Le guide arrive par email ou WhatsApp, immédiatement.</p>
+            <strong>02 · Tu reçois</strong>
+            <p>Le PDF arrive instantanément par WhatsApp ou email. Pas d'attente.</p>
+          </li>
+          <li>
+            <strong>03 · Tu commences</strong>
+            <p>Tu l'ouvres sur ton téléphone, tout de suite.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <section class="section transform">
-      <div class="wrap compare">
-        <div class="col before">
-          <p class="kicker">Avant</p>
-          <p>Stress avant chaque rapport, sensation de ne pas contrôler.</p>
-        </div>
-        <div class="col after">
-          <p class="kicker">Après</p>
-          <p>Un protocole clair à appliquer, étape par étape, à ton rythme.</p>
-        </div>
-      </div>
-      <p class="fine wrap">Le guide donne une méthode, pas un résultat magique. Tu avances à ton rythme.</p>
-    </section>
-
     <section class="section offer" id="commander">
       <div class="wrap offer-box">
-        <p class="kicker">Aujourd'hui seulement</p>
+        <p class="kicker">Accès immédiat</p>
         <p class="price"><strong>600</strong><small>FCFA</small> <s>10 000 FCFA</s></p>
         <ul class="checks">
           <li>Guide complet (65 pages)</li>
-          <li>Livraison immédiate par email ou WhatsApp</li>
+          <li>Reçu instantanément par WhatsApp ou email</li>
           <li>Accès à vie</li>
           <li>Bonus : programme 7 jours inclus</li>
         </ul>
         <a class="btn btn-gold btn-full js-pay" href="https://ipclibuy.mychariow.shop/prd_a0lbiy/checkout" rel="noopener noreferrer">Acheter — 600 FCFA</a>
-        <p class="form-note">Paiement sécurisé. Le guide part dès confirmation.</p>
+        <p class="form-note">Paiement sécurisé. Le PDF part dès confirmation — tu l'as tout de suite.</p>
       </div>
     </section>
 
     <section class="section faq" id="faq">
       <div class="wrap narrow">
-        <p class="kicker">Questions</p>
-        <h2>Réduction des risques</h2>
+        <p class="kicker">FAQ</p>
+        <h2>Tes questions</h2>
         <div class="faq-list">
           <details open>
+            <summary>Je reçois vraiment le guide tout de suite ?</summary>
+            <p>Oui. Dès que le paiement est confirmé, le PDF part instantanément par WhatsApp ou email. Tu n'attends pas.</p>
+          </details>
+          <details>
             <summary>Est-ce sécurisé ?</summary>
             <p>Oui. Le paiement se fait sur une page sécurisée (Mobile Money ou carte). Aucune donnée bancaire n'est stockée sur ce site.</p>
           </details>
           <details>
             <summary>Comment vais-je recevoir le guide ?</summary>
-            <p>Par email ou WhatsApp, en quelques minutes après le paiement.</p>
+            <p>Par WhatsApp ou email, instantanément après le paiement.</p>
           </details>
           <details>
             <summary>Puis-je le lire sur mon téléphone ?</summary>
-            <p>Oui, le PDF est lisible sur téléphone, tablette ou ordinateur.</p>
+            <p>Oui, le PDF s'ouvre tout de suite sur téléphone, tablette ou ordinateur.</p>
           </details>
           <details>
             <summary>Est-ce adapté si je débute ?</summary>
             <p>Oui, le guide est structuré du plus simple au plus avancé.</p>
           </details>
           <details>
-            <summary>Que se passe-t-il après le paiement ?</summary>
-            <p>Tu reçois un message de confirmation avec le guide en pièce jointe.</p>
-          </details>
-          <details>
             <summary>Est-ce discret ?</summary>
-            <p>Oui. Aucune livraison physique — tout se passe par email ou WhatsApp, en privé.</p>
+            <p>Oui. Aucune livraison physique — tout se passe par WhatsApp ou email, en privé.</p>
           </details>
         </div>
       </div>
@@ -246,7 +229,7 @@
       <div class="wrap center">
         <p class="kicker">Ce soir</p>
         <h2>Tu commences à changer les choses.</h2>
-        <p>Le guide complet, reçu en quelques minutes.</p>
+        <p>Le guide complet, reçu instantanément.</p>
         <a class="btn btn-gold js-pay" href="https://ipclibuy.mychariow.shop/prd_a0lbiy/checkout" rel="noopener noreferrer">Acheter — 600 FCFA</a>
       </div>
     </section>
@@ -270,6 +253,6 @@
     <p></p>
   </div>
 
-  <script src="script.js?v=10"></script>
+  <script src="script.js?v=11"></script>
 </body>
 </html>
