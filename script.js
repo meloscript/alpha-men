@@ -35,14 +35,15 @@ function offerEnd() {
 const endAt = offerEnd();
 function pad(n) { return String(n).padStart(2, "0"); }
 function tickCount() {
-  let left = Math.max(0, endAt - Date.now());
-  const h = Math.floor(left / 3600000);
+  const left = Math.max(0, endAt - Date.now());
+  const d = Math.floor(left / 86400000);
+  const h = Math.floor((left % 86400000) / 3600000);
   const m = Math.floor((left % 3600000) / 60000);
   const s = Math.floor((left % 60000) / 1000);
-  const label = `${pad(h)}:${pad(m)}:${pad(s)}`;
-  document.querySelectorAll(".js-count").forEach((el) => {
-    el.textContent = label;
-  });
+  document.querySelectorAll(".js-d").forEach((el) => { el.textContent = pad(d); });
+  document.querySelectorAll(".js-h").forEach((el) => { el.textContent = pad(h); });
+  document.querySelectorAll(".js-m").forEach((el) => { el.textContent = pad(m); });
+  document.querySelectorAll(".js-s").forEach((el) => { el.textContent = pad(s); });
 }
 tickCount();
 window.setInterval(tickCount, 1000);

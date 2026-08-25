@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=24" />
+  <link rel="stylesheet" href="styles.css?v=25" />
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
@@ -41,11 +41,24 @@
           <p class="label">Accès immédiat</p>
           <h1 id="hero-title">Deviens l'homme <em>qu'aucune femme</em> ne peut oublier</h1>
           <p class="lede" id="hero-lede">65 pages. 100% naturel. Reçu instantanément par WhatsApp ou email.</p>
-          <p class="hero-price"><strong>600</strong><span>FCFA</span> <s>10 000 FCFA</s></p>
-          <div class="urgency">
-            <p><span>Vendu :</span> <strong>17</strong></p>
-            <p class="urgency-left"><span>Restant :</span> <strong>3</strong></p>
-            <p class="urgency-clock">Offre à durée limitée · <span class="js-count">--:--:--</span></p>
+          <div class="deal">
+            <div class="deal-stock">
+              <span>Vendu: 17</span>
+              <span>Restant: 3</span>
+            </div>
+            <div class="deal-bar" aria-hidden="true"><i></i></div>
+            <p class="deal-limited">Offre à durée limitée</p>
+            <p class="deal-price"><s>10 000 FCFA</s> <strong>600 FCFA</strong></p>
+            <p class="deal-ends">L'offre se termine dans</p>
+            <div class="deal-timer" aria-label="Compte à rebours">
+              <div class="deal-unit"><b class="js-d">00</b><span>Jours</span></div>
+              <span class="deal-colon" aria-hidden="true">:</span>
+              <div class="deal-unit"><b class="js-h">00</b><span>Heures</span></div>
+              <span class="deal-colon" aria-hidden="true">:</span>
+              <div class="deal-unit"><b class="js-m">00</b><span>Minutes</span></div>
+              <span class="deal-colon" aria-hidden="true">:</span>
+              <div class="deal-unit"><b class="js-s">00</b><span>Secondes</span></div>
+            </div>
           </div>
           <a class="btn btn-gold js-pay" href="https://ipclibuy.mychariow.shop/prd_a0lbiy/checkout" rel="noopener noreferrer" id="hero-cta">Acheter</a>
           <p class="instant-note">Tu paies. Tu reçois le PDF tout de suite.</p>
@@ -184,12 +197,24 @@
 
     <section class="section offer" id="commander">
       <div class="wrap offer-box">
-        <p class="kicker">Accès immédiat</p>
-        <p class="price"><strong>600</strong><small>FCFA</small> <s>10 000 FCFA</s></p>
-        <div class="urgency urgency-offer">
-          <p><span>Vendu :</span> <strong>17</strong></p>
-          <p class="urgency-left"><span>Restant :</span> <strong>3</strong></p>
-          <p class="urgency-clock">Offre à durée limitée · <span class="js-count">--:--:--</span></p>
+        <div class="deal deal-in-offer">
+          <div class="deal-stock">
+            <span>Vendu: 17</span>
+            <span>Restant: 3</span>
+          </div>
+          <div class="deal-bar" aria-hidden="true"><i></i></div>
+          <p class="deal-limited">Offre à durée limitée</p>
+          <p class="deal-price"><s>10 000 FCFA</s> <strong>600 FCFA</strong></p>
+          <p class="deal-ends">L'offre se termine dans</p>
+          <div class="deal-timer" aria-label="Compte à rebours">
+            <div class="deal-unit"><b class="js-d">00</b><span>Jours</span></div>
+            <span class="deal-colon" aria-hidden="true">:</span>
+            <div class="deal-unit"><b class="js-h">00</b><span>Heures</span></div>
+            <span class="deal-colon" aria-hidden="true">:</span>
+            <div class="deal-unit"><b class="js-m">00</b><span>Minutes</span></div>
+            <span class="deal-colon" aria-hidden="true">:</span>
+            <div class="deal-unit"><b class="js-s">00</b><span>Secondes</span></div>
+          </div>
         </div>
         <ul class="checks">
           <li>Guide complet (65 pages)</li>
@@ -263,6 +288,6 @@
     <p></p>
   </div>
 
-  <script src="script.js?v=13"></script>
+  <script src="script.js?v=14"></script>
 </body>
 </html>
