@@ -393,6 +393,72 @@ h3 { font-size: 1.2rem; margin: 6px 0 8px; line-height: 1.2; }
 }
 .btn-full { width: 100%; }
 
+.preview-link {
+  display: inline-block;
+  margin: 10px 0 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--gold-2);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.preview-link-inline {
+  margin: 0;
+  font-size: inherit;
+  color: var(--gold-2);
+}
+.mockup .preview-link { display: block; margin: 10px auto 0; }
+.preview {
+  width: min(640px, calc(100% - 24px));
+  max-height: min(88vh, 860px);
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #0d0d0d;
+  color: var(--text);
+  padding: 22px;
+}
+.preview::backdrop { background: rgba(0, 0, 0, 0.78); }
+.preview-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.close {
+  background: transparent;
+  border: 0;
+  color: var(--gold-2);
+  font-size: 1.6rem;
+  cursor: pointer;
+  line-height: 1;
+}
+.preview-frame {
+  width: 100%;
+  height: min(42vh, 360px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #111;
+  margin: 14px 0 4px;
+}
+.preview-toc { margin: 12px 0; }
+.preview .toc::before { display: none; }
+.preview blockquote {
+  border-left: 2px solid var(--gold);
+  padding-left: 14px;
+  color: var(--muted);
+  font-style: italic;
+  margin: 12px 0 20px;
+}
+.preview-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.preview-actions .btn { flex: 1 1 180px; }
+
 .book {
   position: relative;
   z-index: 1;
@@ -516,7 +582,7 @@ h3 { font-size: 1.2rem; margin: 6px 0 8px; line-height: 1.2; }
   overflow: hidden;
 }
 .mockup img { width: 100%; }
-.mockup figcaption { padding: 12px 16px 16px; color: var(--muted); font-size: 0.85rem; }
+.mockup figcaption { padding: 12px 16px 4px; color: var(--muted); font-size: 0.85rem; }
 .cards { display: grid; gap: 16px; }
 .card {
   background: var(--card);

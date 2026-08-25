@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=32" />
+  <link rel="stylesheet" href="styles.css?v=33" />
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
@@ -44,6 +44,7 @@
           <p class="lede" id="hero-lede">65 pages. 100% natural. Delivered instantly on WhatsApp or email.</p>
           <p class="hero-price"><strong>600</strong><span>FCFA</span> <s>10 000 FCFA</s></p>
           <a class="btn btn-gold js-pay" href="https://ipclibuy.mychariow.shop/prd_a0lbiy/checkout" rel="noopener noreferrer" id="hero-cta">Buy</a>
+          <button class="preview-link" type="button" data-open-preview>Free preview</button>
           <div class="pay-trust">
             <p class="pay-methods" aria-label="Wave, Orange Money, MTN, Moov or card">
               <span class="pm pm-wave">Wave</span>
@@ -139,6 +140,7 @@
           <figure class="mockup">
             <img src="assets/mockup-phone-sommaire.png" alt="The guide open on a phone, 65 pages" width="1080" height="1080" loading="lazy" />
             <figcaption>65 pages · Table of contents</figcaption>
+            <button class="preview-link" type="button" data-open-preview>Free preview</button>
           </figure>
 
           <div class="cards">
@@ -243,6 +245,10 @@
             <p>Yes. The guide goes from simple to advanced.</p>
           </details>
           <details>
+            <summary>Can I see a preview first?</summary>
+            <p>Yes. Open the <button type="button" class="preview-link preview-link-inline" data-open-preview>free preview</button> — table of contents and the first pages. The full 65-page guide is sent after payment.</p>
+          </details>
+          <details>
             <summary>Is it discreet?</summary>
             <p>Yes. No physical delivery — everything happens privately on WhatsApp or email.</p>
           </details>
@@ -288,6 +294,32 @@
     <p></p>
   </div>
 
-  <script src="script.js?v=16"></script>
+  <dialog class="preview" id="preview">
+    <div class="preview-head">
+      <h3>Free preview</h3>
+      <button type="button" class="close" data-close-preview aria-label="Close">×</button>
+    </div>
+    <p class="muted">First pages of the guide — table of contents and introduction. The full 65-page protocol is sent after payment.</p>
+    <iframe class="preview-frame" title="Preview PDF" src="assets/apercu-alpha-men.pdf"></iframe>
+    <ol class="toc preview-toc">
+      <li><span>00</span> Introduction — why this guide, who it's for</li>
+      <li><span>01</span> Understanding male virility</li>
+      <li><span>02</span> Natural ingredients for sexual health</li>
+      <li><span>03</span> Homemade recipes &amp; traditional remedies</li>
+      <li><span>04</span> Daily natural routine</li>
+      <li><span>05</span> Pleasure, rhythm, and positions</li>
+      <li><span>06</span> Ejaculation control &amp; stamina</li>
+      <li class="toc-bonus"><span>+</span> Bonus — 7-day program</li>
+    </ol>
+    <blockquote>
+      “This guide explores natural, local, accessible solutions — no chemical drugs. A clear method, at your pace.”
+    </blockquote>
+    <div class="preview-actions">
+      <a class="btn btn-ghost" href="assets/apercu-alpha-men.pdf" target="_blank" rel="noopener">Download preview PDF</a>
+      <a class="btn btn-gold js-pay" href="https://ipclibuy.mychariow.shop/prd_a0lbiy/checkout" rel="noopener noreferrer" data-close-preview>Buy the full guide</a>
+    </div>
+  </dialog>
+
+  <script src="script.js?v=17"></script>
 </body>
 </html>

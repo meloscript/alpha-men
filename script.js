@@ -148,3 +148,16 @@ function loopBuyPop() {
 
 window.setTimeout(loopBuyPop, 4000);
 
+const preview = document.getElementById("preview");
+if (preview) {
+  document.querySelectorAll("[data-open-preview]").forEach((btn) => {
+    btn.addEventListener("click", () => preview.showModal());
+  });
+  document.querySelectorAll("[data-close-preview]").forEach((btn) => {
+    btn.addEventListener("click", () => preview.close());
+  });
+  preview.addEventListener("click", (event) => {
+    if (event.target === preview) preview.close();
+  });
+}
+
