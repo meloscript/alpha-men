@@ -244,13 +244,13 @@ h3 { font-size: 1.2rem; margin: 6px 0 8px; line-height: 1.2; }
   object-fit: cover;
   object-position: 50% 22%;
   display: block;
-  filter: brightness(0.7);
+  filter: brightness(0.52);
 }
 .hero-scene-shade {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(0,0,0,.32) 0%, rgba(0,0,0,.4) 55%, rgba(0,0,0,.46) 100%);
+    linear-gradient(180deg, rgba(0,0,0,.4) 0%, rgba(0,0,0,.46) 55%, rgba(0,0,0,.52) 100%);
 }
 .hero-grid {
   display: grid;
@@ -961,7 +961,7 @@ details p { margin-top: 10px; color: var(--muted); }
   .hero-scene img { object-position: 52% 18%; }
   .hero-scene-shade {
     background:
-      linear-gradient(90deg, rgba(0,0,0,.42) 0%, rgba(0,0,0,.22) 22%, rgba(0,0,0,.36) 100%);
+      linear-gradient(90deg, rgba(0,0,0,.48) 0%, rgba(0,0,0,.32) 22%, rgba(0,0,0,.44) 100%);
   }
   .hero-grid {
     min-height: 0;
