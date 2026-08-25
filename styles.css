@@ -369,8 +369,23 @@ h3 { font-size: 1.2rem; margin: 6px 0 8px; line-height: 1.2; }
   color: #1a1406;
   background: linear-gradient(180deg, #f6e4a8, #d4b056 48%, #b0892a);
   box-shadow: 0 12px 32px -8px rgba(212, 176, 86, 0.65);
+  overflow: visible;
+  animation: buy-blink 0.9s ease-in-out infinite;
 }
-.btn-gold:hover { filter: brightness(1.05); }
+.btn-gold:hover {
+  animation-play-state: paused;
+  filter: brightness(1.08);
+}
+@keyframes buy-blink {
+  0%, 100% {
+    filter: brightness(1);
+    box-shadow: 0 12px 32px -8px rgba(212, 176, 86, 0.55);
+  }
+  50% {
+    filter: brightness(1.38);
+    box-shadow: 0 0 22px rgba(255, 224, 120, 0.95), 0 10px 28px rgba(212, 176, 86, 0.8);
+  }
+}
 .btn-ghost {
   background: transparent;
   color: var(--gold-2);
