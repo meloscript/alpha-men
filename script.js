@@ -1,5 +1,5 @@
 const CONFIG = {
-  paymentUrl: "https://ipclibuy.mychariow.shop/prd_a0lbiy/checkout",
+  paymentUrl: "https://ipclibuy.mychariow.shop/prd_950n2y/checkout",
   email: "sokomdigital@gmail.com"
 };
 
