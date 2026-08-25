@@ -9,6 +9,15 @@ if (CONFIG.paymentUrl) {
   document.querySelectorAll(".js-pay").forEach((link) => {
     link.setAttribute("href", CONFIG.paymentUrl);
     link.setAttribute("rel", "noopener noreferrer");
+    link.addEventListener("click", () => {
+      if (typeof window.fbq === "function") {
+        window.fbq("track", "InitiateCheckout", {
+          content_name: "ALPHA MEN",
+          value: 600,
+          currency: "XOF"
+        });
+      }
+    });
   });
 }
 
