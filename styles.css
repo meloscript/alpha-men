@@ -241,103 +241,89 @@ h3 { font-size: 1.2rem; margin: 6px 0 8px; line-height: 1.2; }
 .deal {
   background: #fff;
   color: #111;
-  border-radius: 14px;
-  padding: 16px 16px 18px;
-  width: min(100%, 340px);
-  margin: 4px 0 18px;
-  box-shadow: 0 16px 40px rgba(0,0,0,.35);
+  border-radius: 2px;
+  padding: 12px 12px 10px;
+  width: min(100%, 280px);
+  margin: 6px 0 18px;
   text-shadow: none;
 }
 .deal-stock {
   display: flex;
   justify-content: space-between;
-  font-size: 0.95rem;
-  font-weight: 700;
+  font-size: 0.78rem;
+  font-weight: 500;
 }
 .deal-bar {
-  height: 8px;
-  margin: 8px 0 10px;
-  border-radius: 999px;
-  background: #e6e6e6;
+  height: 3px;
+  margin: 8px 0;
+  background: #ececec;
   overflow: hidden;
 }
 .deal-bar i {
   display: block;
   width: 85%;
   height: 100%;
-  border-radius: 999px;
-  background: #e53935;
+  background: #c62828;
 }
 .deal-limited {
-  margin: 0 0 12px;
-  color: #e53935;
-  font-weight: 700;
-  font-size: 0.95rem;
+  margin: 0 0 10px;
+  color: #c62828;
+  font-weight: 500;
+  font-size: 0.75rem;
 }
 .deal-price {
   margin: 0;
   display: flex;
   align-items: baseline;
-  gap: 12px;
+  gap: 10px;
   flex-wrap: wrap;
 }
 .deal-price s {
   color: #9e9e9e;
-  font-size: 1.05rem;
-  font-weight: 600;
+  font-size: 0.85rem;
+  font-weight: 500;
 }
 .deal-price strong {
-  color: #e53935;
-  font-size: clamp(1.7rem, 8vw, 2.05rem);
-  font-weight: 800;
+  color: #c62828;
+  font-size: 1.35rem;
+  font-weight: 700;
   letter-spacing: -0.03em;
   background: none;
-  -webkit-text-fill-color: #e53935;
+  -webkit-text-fill-color: #c62828;
   filter: none;
 }
 .deal-ends {
-  margin: 16px 0 10px;
+  margin: 14px 0 8px;
   text-align: center;
-  font-weight: 800;
-  font-size: 0.95rem;
+  font-weight: 500;
+  font-size: 0.75rem;
   color: #111;
 }
 .deal-timer {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
 }
 .deal-unit {
-  flex: 1;
-  max-width: 64px;
-  background: #ededed;
-  border-radius: 10px;
-  padding: 8px 2px 6px;
   text-align: center;
 }
 .deal-unit b {
   display: block;
-  font-size: 1.25rem;
-  font-weight: 800;
+  font-size: 1.05rem;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
-  line-height: 1.1;
+  line-height: 1;
   color: #111;
 }
 .deal-unit span {
   display: block;
-  margin-top: 2px;
-  font-size: 0.58rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
+  margin-top: 5px;
+  font-size: 0.52rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #757575;
 }
-.deal-colon {
-  font-weight: 800;
-  font-size: 1.15rem;
-  color: #111;
-  padding-bottom: 14px;
-}
-.deal-in-offer { width: 100%; max-width: 360px; margin: 0 auto 22px; }
+.deal-in-offer { width: 100%; max-width: 280px; margin: 0 auto 20px; }
 .hero-copy .btn {
   width: 100%;
   max-width: 280px;
