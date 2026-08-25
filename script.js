@@ -5,16 +5,16 @@ const CONFIG = {
 
 const variants = {
   a: {
-    html: "Deviens l'homme <em>qu'aucune femme</em> ne peut oublier",
-    lede: "65 pages. 100% naturel. Reçu instantanément par WhatsApp ou email."
+    html: "Become the man <em>no woman</em> can forget",
+    lede: "65 pages. 100% natural. Delivered instantly on WhatsApp or email."
   },
   b: {
-    html: "Tu finis trop vite ? <em>Voici comment changer ça</em>",
-    lede: "Un protocole simple, 100% naturel. PDF reçu instantanément."
+    html: "You finish too fast? <em>Here's how to change that</em>",
+    lede: "A simple protocol, 100% natural. PDF delivered instantly."
   },
   c: {
-    html: "La méthode que <em>peu d'hommes connaissent</em>",
-    lede: "Techniques naturelles, claires. Tu reçois le guide tout de suite."
+    html: "The method <em>few men know</em>",
+    lede: "Clear natural techniques. You get the guide right away."
   }
 };
 
@@ -55,30 +55,64 @@ if (CONFIG.paymentUrl) {
   });
 }
 
-const names = [
-  "Kouadio", "Koffi", "Yao", "Kouamé", "Konan", "Amani", "Bakary", "Seydou",
-  "Ibrahim", "Adama", "Moussa", "Franck", "Serge", "Wilfried", "Didier",
-  "Landry", "Yannick", "Junior", "Stéphane", "Armand", "Brice", "Hervé",
-  "Cheick", "Mamadou", "Issa", "Karim", "Ousmane", "Souleymane", "Cédric",
-  "Jean-Marc", "Patrick", "Alain", "Désiré", "Honoré", "Ange", "Abou",
-  "Christian", "Éric", "Gilles", "Marcel"
-];
-const places = [
-  "Yopougon", "Cocody", "Abobo", "Adjamé", "Treichville", "Marcory",
-  "Koumassi", "Port-Bouët", "Riviera", "Angré", "Deux Plateaux", "Biétry",
-  "Vridi", "Gonzagueville", "Niangon", "Williamsville", "Bassam",
-  "Bingerville", "Anyama", "Plateau", "Attécoubé", "Palmeraie", "Zone 4",
-  "Siporex", "Toit Rouge", "Angré 8e", "Riviera 2", "Abobo Gare"
+const pools = [
+  {
+    names: [
+      "Kouadio", "Koffi", "Yao", "Kouamé", "Konan", "Amani", "Bakary", "Seydou",
+      "Adama", "Moussa", "Franck", "Serge", "Wilfried", "Didier", "Landry",
+      "Yannick", "Junior", "Stéphane", "Armand", "Brice", "Hervé", "Cheick",
+      "Mamadou", "Issa", "Karim", "Ousmane", "Souleymane", "Cédric", "Jean-Marc",
+      "Patrick", "Alain", "Désiré", "Honoré", "Ange", "Abou", "Christian",
+      "Éric", "Gilles", "Marcel"
+    ],
+    places: [
+      "Yopougon", "Cocody", "Abobo", "Adjamé", "Treichville", "Marcory",
+      "Koumassi", "Port-Bouët", "Riviera", "Angré", "Deux Plateaux", "Biétry",
+      "Vridi", "Gonzagueville", "Niangon", "Williamsville", "Bassam",
+      "Bingerville", "Anyama", "Plateau", "Attécoubé", "Palmeraie", "Zone 4",
+      "Siporex", "Toit Rouge", "Angré 8e", "Riviera 2", "Abobo Gare"
+    ]
+  },
+  {
+    names: [
+      "Chinedu", "Emeka", "Tunde", "Femi", "Kunle", "Wale", "Nnamdi", "Ifeanyi",
+      "Olumide", "Adebayo", "Seyi", "Tobi", "Chukwudi", "Obinna", "Kayode",
+      "Segun", "Uche", "Tochukwu", "Jide", "Dele", "Chidi", "Ikenna", "Efe",
+      "Osaze", "Ahmed", "Musa", "Yusuf", "Babatunde", "Chibuzo", "Seun",
+      "Bode", "Nosa", "Timi", "Gbolahan"
+    ],
+    places: [
+      "Lagos", "Abuja", "Port Harcourt", "Ibadan", "Kano", "Enugu", "Benin City",
+      "Abeokuta", "Kaduna", "Warri", "Ikeja", "Surulere", "Lekki", "Ilorin",
+      "Jos", "Onitsha", "Aba", "Calabar", "Uyo", "Asaba", "Owerri", "Akure",
+      "Zaria", "Ajah", "Yaba", "Garki", "Wuse", "Trans Amadi"
+    ]
+  },
+  {
+    names: [
+      "Kwame", "Kofi", "Kwesi", "Yaw", "Kojo", "Kwabena", "Akwasi", "Kwaku",
+      "Fiifi", "Nana", "Kwadwo", "Richmond", "Prince", "Emmanuel", "Isaac",
+      "Francis", "Bright", "Justice", "Courage", "Kelvin", "Derrick", "Bernard",
+      "Godwin", "Evans", "Dennis", "Felix", "Papa", "Kobina"
+    ],
+    places: [
+      "Accra", "Kumasi", "Tamale", "Takoradi", "Cape Coast", "Tema", "Ashaiman",
+      "Madina", "Kasoa", "Sunyani", "Ho", "Koforidua", "Techiman", "Obuasi",
+      "Spintex", "East Legon", "Dansoman", "Nungua", "Adenta", "Kaneshie",
+      "Osu", "Achimota", "Dome", "Weija"
+    ]
+  }
 ];
 const lines = [
-  (n, p) => `<strong>${n}</strong> · ${p} vient d'acheter — reçu instantanément`,
-  (n, p) => `<strong>${n}</strong> à ${p} a le PDF maintenant`,
-  (n, p) => `<strong>${n}</strong> · ${p} vient de payer. Déjà reçu.`
+  (n, p) => `<strong>${n}</strong> · ${p} just bought — delivered instantly`,
+  (n, p) => `<strong>${n}</strong> in ${p} has the PDF now`,
+  (n, p) => `<strong>${n}</strong> · ${p} just paid. Already received.`
 ];
 
 const pop = document.getElementById("buy-pop");
 const popText = pop.querySelector("p");
 let lastKey = "";
+let lastPool = null;
 
 function pick(list, avoid) {
   let item;
@@ -90,8 +124,10 @@ function pick(list, avoid) {
 
 function showBuyPop() {
   if (document.hidden) return;
-  const name = pick(names, lastKey.split("|")[0]);
-  const place = pick(places, lastKey.split("|")[1]);
+  const pool = pick(pools, lastPool);
+  lastPool = pool;
+  const name = pick(pool.names, lastKey.split("|")[0]);
+  const place = pick(pool.places, lastKey.split("|")[1]);
   lastKey = `${name}|${place}`;
   const line = lines[Math.floor(Math.random() * lines.length)];
   popText.innerHTML = line(name, place);
