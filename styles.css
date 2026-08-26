@@ -169,26 +169,6 @@ h3 { font-size: 1.2rem; margin: 6px 0 8px; line-height: 1.2; }
   font-weight: 600;
 }
 .reassure-row span { white-space: nowrap; }
-.livraison-fade {
-  position: absolute;
-  z-index: 4;
-  right: 0;
-  bottom: 118px;
-  width: min(230px, 58vw);
-  pointer-events: none;
-  -webkit-mask-image: radial-gradient(ellipse 86% 88% at 55% 50%, #000 46%, rgba(0, 0, 0, 0.65) 72%, transparent 92%);
-  -webkit-mask-size: 100% 100%;
-  -webkit-mask-repeat: no-repeat;
-  mask-image: radial-gradient(ellipse 86% 88% at 55% 50%, #000 46%, rgba(0, 0, 0, 0.65) 72%, transparent 92%);
-  mask-size: 100% 100%;
-  mask-repeat: no-repeat;
-}
-.livraison-fade img {
-  width: 100%;
-  max-width: none;
-  height: auto;
-  display: block;
-}
 .instant-note {
   margin: 8px 0 0;
   color: var(--gold-2);
@@ -1033,12 +1013,6 @@ details p { margin-top: 10px; color: var(--muted); }
   }
   .hero-copy .btn { width: auto; max-width: none; }
   .hero-copy .pay-trust { max-width: 380px; }
-  .livraison-fade {
-    left: min(38%, 440px);
-    right: auto;
-    bottom: 14%;
-    width: min(340px, 32vw);
-  }
   .hero-visual { display: block; z-index: 4; max-width: 400px; order: 0; margin: 0 auto; }
   .product-shot { display: none; }
   .lede { font-size: 1rem; margin: 10px 0 14px; max-width: 28ch; }
