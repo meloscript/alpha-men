@@ -12,47 +12,47 @@ if (CONFIG.paymentUrl) {
       if (typeof window.fbq === "function") {
         window.fbq("track", "InitiateCheckout", {
           content_name: "ALPHA MEN",
-          value: 1500,
-          currency: "NGN"
+          value: 2.9,
+          currency: "USD"
         });
       }
     });
   });
 }
 
-const NG_BUYS = [
-  ["Emeka", "Lagos"],
-  ["Tunde", "Ibadan"],
-  ["Chinedu", "Abuja"],
-  ["Ibrahim", "Kano"],
-  ["Adewale", "Ikeja"],
-  ["Yusuf", "Kaduna"],
-  ["Chukwuemeka", "Enugu"],
-  ["Seyi", "Abeokuta"],
-  ["Nnamdi", "Port Harcourt"],
-  ["Kunle", "Akure"],
-  ["Musa", "Jos"],
-  ["Babatunde", "Ilorin"],
-  ["Ifeanyi", "Owerri"],
-  ["Ahmed", "Maiduguri"],
-  ["Femi", "Abeokuta"],
-  ["Obinna", "Aba"],
-  ["Samuel", "Benin City"],
-  ["Daniel", "Uyo"],
-  ["Victor", "Warri"],
-  ["Michael", "Calabar"],
-  ["Chidi", "Onitsha"],
-  ["Hassan", "Sokoto"],
-  ["Oluwaseun", "Osogbo"],
-  ["Kelvin", "Asaba"],
-  ["David", "Lagos"]
+const US_BUYS = [
+  ["James", "Houston"],
+  ["Marcus", "Atlanta"],
+  ["Chris", "Chicago"],
+  ["Ryan", "Dallas"],
+  ["Tyler", "Phoenix"],
+  ["Jordan", "Miami"],
+  ["Alex", "New York"],
+  ["Kevin", "Los Angeles"],
+  ["Brandon", "Denver"],
+  ["Mike", "Seattle"],
+  ["Anthony", "Philadelphia"],
+  ["Justin", "Austin"],
+  ["Derek", "Detroit"],
+  ["Nathan", "Charlotte"],
+  ["Eric", "San Diego"],
+  ["Jason", "Boston"],
+  ["Brian", "Nashville"],
+  ["Kyle", "Tampa"],
+  ["Andre", "Baltimore"],
+  ["Luis", "San Antonio"],
+  ["Carlos", "Orlando"],
+  ["Derrick", "Cleveland"],
+  ["Malik", "Washington"],
+  ["Omar", "Las Vegas"],
+  ["Sean", "Portland"]
 ];
 
 (function startPurchaseToasts() {
   const pop = document.getElementById("buy-pop");
   if (!pop) return;
   const line = pop.querySelector("p");
-  const queue = NG_BUYS.slice().sort(() => Math.random() - 0.5);
+  const queue = US_BUYS.slice().sort(() => Math.random() - 0.5);
   let i = 0;
 
   function show() {
