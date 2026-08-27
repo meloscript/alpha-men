@@ -1,6 +1,5 @@
 const CONFIG = {
-  paymentUrl: "https://ipclibuy.mychariow.shop/prd_950n2y/checkout",
-  email: "sokomdigital@gmail.com"
+  paymentUrl: "https://ipclibuy.mychariow.shop/prd_950n2y/checkout"
 };
 
 document.getElementById("year").textContent = new Date().getFullYear();
